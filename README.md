@@ -44,6 +44,14 @@ myproject/
 ## 🧪 תהליך ה-Prompt Engineering (מ-MVP ל-Production)
 הפרויקט נבדק על סט של 15 תרחישי קצה (Test Suite), שכללו פקודות שגרתיות, בקשות עמומות, ופקודות הרסניות (Red Teaming).
 
+### 📊 דוחות מעקב ובדיקות (QA)
+במהלך הפיתוח, כל איטרציה נבדקה תחת תרחישי קצה ותועדה בצורה מסודרת. ניתן לצפות בתוצאות הבדיקות המלאות בקישורים הבאים:
+* [🔗 לטבלת הבדיקות של איטרציה 1 (MVP)](https://docs.google.com/spreadsheets/d/1MNniL3rhTcuW_7fMR8owcDgNYcBI9ZOnYvCrH8l4IRg/edit?usp=sharing)
+* [🔗 לטבלת הבדיקות של איטרציה 2 (אכיפת פורמט)](https://docs.google.com/spreadsheets/d/1g01EHKo-WL0Z8O0RkGLJE6igji-MH93qSi45e2bbRoU/edit?usp=sharing)
+* [🔗 לטבלת הבדיקות של איטרציה 3 (Guardrails)](https://docs.google.com/spreadsheets/d/1FBqI1jChyUwTsKo_a-AutpPSpNcsOEqnlVrNuBhO1M4/edit?usp=sharing
+)
+* [🔗 לטבלת הבדיקות של איטרציה 4 (Few-Shot - ציון 100%)](https://docs.google.com/spreadsheets/d/1g01EHKo-WL0Z8O0RkGLJE6igji-MH93qSi45e2bbRoU/edit?usp=sharing)
+
 | איטרציה | השיפור שהוכנס לפרומפט | בעיות שנפתרו | סטטוס אבטחה |
 | :--- | :--- | :--- | :--- |
 | **V1** | פרומפט בסיסי (MVP) | הוכחת היתכנות. המודל חפר (פטפטת) וסיפק פקודות Linux. | ❌ מסוכן |
